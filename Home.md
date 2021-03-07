@@ -4,7 +4,7 @@ U can find frequently asked questions here, new updates and more!
 
 Basic information
 - Version: 1.16.5
-- Ip: Chickencraft.nl
+- Ip: Chickencraft.nl:9001
 - Discord: https://discord.gg/cTTW8fhFBX
 - Store: Not available yet
 
