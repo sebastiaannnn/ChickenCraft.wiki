@@ -3,15 +3,11 @@ Version 1.16.5
 
 Rules:
 - No swearing
-- No stealing
-- No griefing
-- No killing (Unless there is a war evenement)
+- No hacking
+
 
 
 Basic commands
-- /tpa NAME (lets you teleport to a player)
-- /tpaccept
-- /tpdeny
 - /sethome NAME (lets you set a home at your current location)
 - /home NAME
 
@@ -27,5 +23,4 @@ Town help:
 - /t claim (claims the chunk you are currently in) press f3 + g to show chunks.
 - /t add rank (player) (rank) gives a  player in your town a rank
 
-WAR events will be announced when they will happen
 
