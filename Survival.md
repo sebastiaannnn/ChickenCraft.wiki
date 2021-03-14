@@ -4,6 +4,7 @@ Version 1.16.5
 Rules:
 - No swearing
 - No hacking
+- No griefing in own town
 
 
 everyone, a test week is here. Both survival's are merged. People from the ChickenCraft survival can start building again. Make your own nations go alone or start a war...
@@ -22,7 +23,7 @@ everyone, a test week is here. Both survival's are merged. People from the Chick
 
 6. The first 3 days pvp is turned off, After that it will be enabled.
 
-7. Trust your nation members wisely, they can grief you or steal from u and betray you.
+7. Trust your nation members wisely, they can steal from u and betray you.
 
 
 
