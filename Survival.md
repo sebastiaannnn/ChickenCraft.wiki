@@ -21,7 +21,7 @@ everyone, a test week is here. Both survival's are merged. People from the Chick
 
 5. A court is made and  it's members will be elected who will solve any controversies.
 
-6. The first 3 days pvp is turned off, After that it will be enabled.
+6. The first 3 days pvp is turned off, After that it will be enabled. The first 3 days u are NOT allowed to kill/steal/grief
 
 7. Trust your nation members wisely, they can steal from u and betray you.
 
